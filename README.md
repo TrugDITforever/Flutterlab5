@@ -23,7 +23,11 @@ Create, edit, and delete notes in real-time using `Provider` and `ChangeNotifier
 ✅ Persistent in-memory state  
 
 ## 🖼️ Demo Video
-🎥 *(Paste demo video link here)*
+🎥
+
+
+https://github.com/user-attachments/assets/290f3878-71ed-406d-80f5-c828f2b38781
+
 
 ## ▶️ Run
 ```bash
